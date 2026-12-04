@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio personal de presentación profesional y proyectos de desarrollo de software.">
+    <meta name="theme-color" content="#0B3B70">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Portfolio">
+    <title>Mi Portfolio | Kevin Peralta</title>
+    <link rel="manifest" href="./manifest.json">
+    <link rel="icon" type="image/png" sizes="192x192" href="./img/icons/icon-192.png">
+    <link rel="apple-touch-icon" href="./img/icons/icon-192.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+    <header>
+        <div class="encabezado">
+            <a href="#inicio" class="logo">Mi Portfolio</a>
+            <div class="header-actions">
+                <button type="button" id="theme-toggle" aria-label="Activar modo claro" title="Activar modo claro">☀️ Modo claro</button>
+                <button type="button" id="menu-btn" aria-label="Abrir menú">☰</button>
+            </div>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- =========================
+             INICIO
+        ========================== -->
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <p class="hero-subtitle">Hola, soy</p>
+                <h1>Kevin</h1>
+                <h2>Desarrollador Web</h2>
+                <p>
+                    Soy una persona apasionada por la tecnología y el desarrollo de aplicaciones.
+                    Actualmente estoy aprendiendo y desarrollando mis conocimientos en programación y desarrollo web.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn">Ver proyectos</a>
+                    <a href="#contacto" class="btn btn-outline">Contactarme</a>
+                </div>
+            </div>
+
+            <!-- TARJETA DE CÓDIGO -->
+            <div class="hero-code">
+                <div class="code-header">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="code-content">
+                    <p><span>&lt;developer&gt;</span></p>
+                    <p class="code-indent">name: <span>"Kevin"</span></p>
+                    <p class="code-indent">skills: <span>["HTML", "CSS", "Python"]</span></p>
+                    <p class="code-indent">projects: <span>3</span></p>
+                    <p class="code-indent">status: <span>"Learning"</span></p>
+                    <p><span>&lt;/developer&gt;</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             SOBRE MÍ
+        ========================== -->
+        <section id="sobre-mi" class="about-page">
+            <div class="about-image">
+                <div class="image-container">
+                    <img src="img/foto-perfil.jpg" alt="Foto de Kevin">
+                </div>
+            </div>
+            <div class="about-content">
+                <p class="section-subtitle">Conoceme</p>
+                <h1>Sobre mí</h1>
+                <p>
+                    Soy Kevin Peralta, una persona interesada en el mundo de la tecnología y el desarrollo web.
+                    Actualmente estoy aprendiendo a crear sitios web utilizando HTML y CSS.
+                </p>
+                <p>
+                    Me gusta aprender cosas nuevas, experimentar con diferentes tecnologías y transformar ideas en proyectos reales.
+                </p>
+                <p>
+                    Mi objetivo es seguir desarrollando mis habilidades y crecer cada vez más dentro del mundo de la programación.
+                </p>
+            </div>
+        </section>
+
+        <!-- =========================
+             HABILIDADES
+        ========================== -->
+        <section id="habilidades" class="skills-page">
+            <div class="skills-header">
+                <p class="section-subtitle">Tecnologías</p>
+                <h1>Habilidades</h1>
+                <p>
+                    Estas son algunas de las tecnologías y herramientas con las que tengo experiencia y que continúo aprendiendo.
+                </p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-number">01</span>
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/python" alt="Python"></div>
+                    <div class="skill-info">
+                        <h2>Python</h2>
+                        <p>Programación y desarrollo de aplicaciones.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">02</span>
+                    <div class="skill-icon"><img src="https://api.iconify.design/vscode-icons:file-type-access.svg" alt="Microsoft Access"></div>
+                    <div class="skill-info">
+                        <h2>Microsoft Access</h2>
+                        <p>Gestión y manejo de bases de datos.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">03</span>
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/mysql" alt="MySQL"></div>
+                    <div class="skill-info">
+                        <h2>MySQL</h2>
+                        <p>Bases de datos y consultas SQL.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">04</span>
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/c" alt="C"></div>
+                    <div class="skill-info">
+                        <h2>C</h2>
+                        <p>Programación y desarrollo de aplicaciones.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">05</span>
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/cplusplus" alt="C++"></div>
+                    <div class="skill-info">
+                        <h2>C++</h2>
+                        <p>Programación orientada a objetos y desarrollo.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">06</span>
+                    <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"></div>
+                    <div class="skill-info">
+                        <h2>Java</h2>
+                        <p>Desarrollo de aplicaciones y programación.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">07</span>
+                    <div class="skill-icon"><img src="https://flet.dev/img/logo.svg" alt="Flet"></div>
+                    <div class="skill-info">
+                        <h2>Flet</h2>
+                        <p>Desarrollo de interfaces y aplicaciones.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">08</span>
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/html5" alt="HTML5"></div>
+                    <div class="skill-info">
+                        <h2>HTML</h2>
+                        <p>Estructura y desarrollo de páginas web.</p>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-number">09</span>
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/css" alt="CSS"></div>
+                    <div class="skill-info">
+                        <h2>CSS</h2>
+                        <p>Diseño y estilos para páginas web.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             PROYECTOS
+        ========================== -->
+        <section id="proyectos" class="projects-page">
+
+            <div class="section-header">
+                <p class="section-subtitle">Mi trabajo</p>
+                <h1>Proyectos</h1>
+                <p>
+                    Una selección de aplicaciones y sitios web que fui desarrollando mientras aprendo programación y desarrollo web.
+                </p>
+            </div>
+
+            <!-- PROYECTO 01 -->
+            <article class="project-card project-tkinter">
+                <div class="project-info">
+                    <div class="project-number">01</div>
+                    <p class="project-type">APLICACIONES DE ESCRITORIO</p>
+                    <h2>Aplicaciones con Tkinter</h2>
+                    <p class="project-description">
+                        Conjunto de aplicaciones desarrolladas en Python utilizando Tkinter para crear interfaces gráficas de escritorio.
+                    </p>
+                    <p class="project-description">
+                        En este proyecto desarrollé una calculadora de operaciones básicas y una aplicación para gestionar una lista de tareas.
+                    </p>
+                    <div class="project-technologies">
+                        <span>Python</span>
+                        <span>Tkinter</span>
+                    </div>
+                </div>
+
+                <div class="project-gallery tkinter-gallery">
+                    <figure class="project-image">
+                        <a href="#img1">
+                            <img src="img/proyectos/calculadora.png" alt="Calculadora desarrollada con Tkinter">
+                        </a>
+                        <figcaption>Calculadora</figcaption>
+                    </figure>
+
+                    <figure class="project-image">
+                        <a href="#img2">
+                            <img src="img/proyectos/tareas.png" alt="Aplicación de lista de tareas desarrollada con Tkinter">
+                        </a>
+                        <figcaption>Lista de tareas</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- PROYECTO 02 -->
+            <article class="project-card project-tienda">
+                <div class="project-info">
+                    <div class="project-number">02</div>
+                    <p class="project-type">DESARROLLO WEB</p>
+                    <h2>Tienda Básicos</h2>
+                    <p class="project-description">
+                        Sitio web de una tienda online con catálogo de productos, carrito de compras y sistema de usuarios.
+                    </p>
+                    <p class="project-description">
+                        El proyecto cuenta con diferentes vistas como inicio, productos, carrito e inicio de sesión y registro.
+                    </p>
+                    <div class="project-technologies">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                    </div>
+                </div>
+
+                <div class="project-gallery web-gallery">
+                    <figure class="project-image main-image">
+                        <a href="#img3">
+                            <img src="img/proyectos/tienda-basicos-inicio.png" alt="Página principal de Tienda Básicos">
+                        </a>
+                        <figcaption>Página principal</figcaption>
+                    </figure>
+
+                    <figure class="project-image">
+                        <a href="#img4">
+                            <img src="img/proyectos/tienda-basicos-carrito.png" alt="Carrito de compras de Tienda Básicos">
+                        </a>
+                        <figcaption>Carrito</figcaption>
+                    </figure>
+
+                    <figure class="project-image">
+                        <a href="#img5">
+                            <img src="img/proyectos/tienda-basicos-login.png" alt="Inicio de sesión de Tienda Básicos">
+                        </a>
+                        <figcaption>Login / Registro</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <!-- PROYECTO 03 -->
+            <article class="project-card project-ecommerce">
+                <div class="project-info">
+                    <div class="project-number">03</div>
+                    <p class="project-type">E-COMMERCE + ADMINISTRACIÓN</p>
+                    <h2>Tienda Online</h2>
+                    <p class="project-description">
+                        Proyecto de comercio electrónico con catálogo de productos, categorías y diferentes secciones para los usuarios.
+                    </p>
+                    <p class="project-description">
+                        También desarrollé un panel administrativo desde el cual se pueden gestionar productos y categorías.
+                    </p>
+                    <div class="project-technologies">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                    </div>
+                </div>
+
+                <div class="project-gallery ecommerce-gallery">
+                    <figure class="project-image main-image">
+                        <a href="#img6">
+                            <img src="img/proyectos/ecommerce-inicio.png" alt="Página principal de tienda online">
+                        </a>
+                        <figcaption>Página principal</figcaption>
+                    </figure>
+
+                    <figure class="project-image">
+                        <a href="#img7">
+                            <img src="img/proyectos/ecommerce-productos.png" alt="Página de productos">
+                        </a>
+                        <figcaption>Productos</figcaption>
+                    </figure>
+
+                    <figure class="project-image">
+                        <a href="#img8">
+                            <img src="img/proyectos/ecommerce-admin.png" alt="Panel administrador">
+                        </a>
+                        <figcaption>Panel administrador</figcaption>
+                    </figure>
+
+                    <figure class="project-image">
+                        <a href="#img9">
+                            <img src="img/proyectos/ecommerce-agregar.png" alt="Formulario para agregar productos">
+                        </a>
+                        <figcaption>Agregar producto</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+        </section>
+
+        <!-- MODALES LIGHTBOX PANTALLA COMPLETA (:target) -->
+        <div id="img1" class="lightbox">
+            <a href="#proyectos" class="lightbox-close">
+                <img src="img/proyectos/calculadora.png" alt="Calculadora ampliada">
+                <span class="lightbox-close-btn">✕ Click para cerrar</span>
+            </a>
+        </div>
+
+        <div id="img2" class="lightbox">
+            <a href="#proyectos" class="lightbox-close">
+                <img src="img/proyectos/tareas.png" alt="Lista de tareas ampliada">
+                <span class="lightbox-close-btn">✕ Click para cerrar</span>
+            </a>
+        </div>
+
+        <div id="img3" class="lightbox">
+            <a href="#proyectos" class="lightbox-close">
+                <img src="img/proyectos/tienda-basicos-inicio.png" alt="Página principal ampliada">
+                <span class="lightbox-close-btn">✕ Click para cerrar</span>
+            </a>
+        </div>
+
+        <div id="img4" class="lightbox">
+            <a href="#proyectos" class="lightbox-close">
+                <img src="img/proyectos/tienda-basicos-carrito.png" alt="Carrito ampliado">
+                <span class="lightbox-close-btn">✕ Click para cerrar</span>
+            </a>
+        </div>
+
+        <div id="img5" class="lightbox">
+            <a href="#proyectos" class="lightbox-close">
+                <img src="img/proyectos/tienda-basicos-login.png" alt="Login ampliado">
+                <span class="lightbox-close-btn">✕ Click para cerrar</span>
+            </a>
+        </div>
+
+        <div id="img6" class="lightbox">
+            <a href="#proyectos" class="lightbox-close">
+                <img src="img/proyectos/ecommerce-inicio.png" alt="Página principal ampliada">
+                <span class="lightbox-close-btn">✕ Click para cerrar</span>
+            </a>
+        </div>
+
+        <div id="img7" class="lightbox">
+            <a href="#proyectos" class="lightbox-close">
+                <img src="img/proyectos/ecommerce-productos.png" alt="Productos ampliado">
+                <span class="lightbox-close-btn">✕ Click para cerrar</span>
+            </a>
+        </div>
+
+        <div id="img8" class="lightbox">
+            <a href="#proyectos" class="lightbox-close">
+                <img src="img/proyectos/ecommerce-admin.png" alt="Panel admin ampliado">
+                <span class="lightbox-close-btn">✕ Click para cerrar</span>
+            </a>
+        </div>
+
+        <div id="img9" class="lightbox">
+            <a href="#proyectos" class="lightbox-close">
+                <img src="img/proyectos/ecommerce-agregar.png" alt="Agregar producto ampliado">
+                <span class="lightbox-close-btn">✕ Click para cerrar</span>
+            </a>
+        </div>
+
+        <!-- =========================
+             CONTACTO
+        ========================== -->
+        <section id="contacto" class="contact-page">
+            <div class="section-header">
+                <p class="section-subtitle">Hablemos</p>
+                <h1>Contacto</h1>
+                <p>
+                    ¿Tenés alguna consulta o proyecto en mente? Ponete en contacto conmigo a través del formulario o mis redes sociales.
+                </p>
+            </div>
+
+            <div class="contact-container">
+                <!-- FORMULARIO DE CONTACTO -->
+                <form action="https://formspree.io/f/tu-id-formspree" method="POST" class="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="name" placeholder="Tu nombre" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="message" rows="5" placeholder="Escribí tu mensaje acá..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Enviar mensaje</button>
+                </form>
+
+                <!-- REDES Y MEDIOS DE CONTACTO -->
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h3>Email</h3>
+                        <a href="mailto:tuemail@ejemplo.com">kevinaugusto15000@gmail.com</a>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Ubicación</h3>
+                        <p>Argentina</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Redes Sociales</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer>
+        <p>© 2026 Kevin. Todos los derechos reservados.</p>
+    </footer>
+    <script src="./Js/script.js"></script>
+</body>
+</html>
