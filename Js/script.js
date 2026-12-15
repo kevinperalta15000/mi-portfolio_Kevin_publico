@@ -121,3 +121,15 @@ document.addEventListener("keydown", (evento) => {                 // Escucha la
         }                                                          // Cierra la comprobación.
     }                                                              // Cierra la comprobación de la tecla Escape.
 });                                                                // Termina el escucha de teclado.
+
+// =========================================================
+// BLOQUE 8: Registro de la aplicación instalable (funcionamiento sin conexión)
+// Registra el archivo sw.js para habilitar la instalación desde el navegador.
+// =========================================================
+if ("serviceWorker" in navigator) {                                // Comprueba si el navegador admite aplicaciones instalables.
+    window.addEventListener("load", () => {                        // Espera a que termine de cargar toda la página.
+        navigator.serviceWorker.register("./sw.js").catch(() => {  // Registra el archivo sw.js para habilitar instalación y caché.
+            // Si se abre como archivo local sin servidor, simplemente no registra el servicio.
+        });                                                        // Cierra el registro del servicio.
+    });                                                            // Cierra el evento de carga completa.
+}                                                                  // Cierra la comprobación de compatibilidad.
