@@ -1,25 +1,42 @@
-{
-  "name": "Mi Portfolio",
-  "short_name": "Portfolio",
-  "description": "Portfolio personal de presentación profesional y proyectos de desarrollo de software.",
-  "lang": "es-AR",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#FFFFFF",
-  "theme_color": "#0B3B70",
-  "icons": [
-    {
-      "src": "./img/icons/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "./img/icons/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
-}
+// =========================================================
+// BLOQUE 1: Identidad de la aplicación
+// Define el nombre, descripción e idioma del portafolio.
+// =========================================================
+{ // Abre la configuración principal de la aplicación.
+  "name": "Mi Portfolio", // Nombre completo de la aplicación al instalarla.
+  "short_name": "Portfolio", // Nombre corto que aparece debajo del ícono.
+  "description": "Portfolio personal de presentación profesional y proyectos de desarrollo de software.", // Descripción breve de qué trata la aplicación.
+  "lang": "es-AR", // Idioma principal (español de Argentina).
+
+  // =========================================================
+  // BLOQUE 2: Inicio, alcance y forma de abrir
+  // Indica dónde arranca y cómo se muestra en pantalla.
+  // =========================================================
+  "start_url": "./", // Carpeta desde donde inicia al abrir la aplicación.
+  "scope": "./", // Zona del sitio que forma parte de la aplicación.
+  "display": "standalone", // Se abre como aplicación propia sin la barra del navegador.
+
+  // =========================================================
+  // BLOQUE 3: Colores de la aplicación
+  // Define los colores de carga y de la barra superior.
+  // =========================================================
+  "background_color": "#FFFFFF", // Color de fondo de la pantalla de carga (blanco).
+  "theme_color": "#0B3B70", // Color de la barra superior del sistema (azul oscuro).
+
+  // =========================================================
+  // BLOQUE 4: Íconos de la aplicación
+  // Lista las imágenes que se usan como ícono al instalarla.
+  // =========================================================
+  "icons": [ // Abre la lista de íconos disponibles.
+    { // Abre la configuración del primer ícono.
+      "src": "./img/icons/icon-192.png", // Ruta del archivo del ícono mediano.
+      "sizes": "192x192", // Tamaño del ícono en píxeles.
+      "type": "image/png" // Formato de imagen del archivo.
+    }, // Cierra el primer ícono.
+    { // Abre la configuración del segundo ícono.
+      "src": "./img/icons/icon-512.png", // Ruta del archivo del ícono grande.
+      "sizes": "512x512", // Tamaño del ícono grande en píxeles.
+      "type": "image/png" // Formato de imagen del archivo.
+    } // Cierra el segundo ícono.
+  ] // Cierra la lista de íconos.
+} // Cierra toda la configuración de la aplicación.

@@ -1,476 +1,481 @@
-<!DOCTYPE html>
-<html lang="es">
+<!DOCTYPE html> <!-- Indica que el documento usa el estándar moderno de páginas web. -->
+<!-- =========================================================
+     BLOQUE 1: Configuración inicial del documento
+     Prepara el idioma, el título de la pestaña y conecta los estilos.
+========================================================= -->
+<html lang="es"> <!-- Abre la página e indica que está escrita en español. -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio personal de presentación profesional y proyectos de desarrollo de software.">
-    <meta name="theme-color" content="#0B3B70">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="Portfolio">
-    <title>Mi Portfolio | Kevin Peralta</title>
-    <link rel="manifest" href="./manifest.json">
-    <link rel="icon" type="image/png" sizes="192x192" href="./img/icons/icon-192.png">
-    <link rel="apple-touch-icon" href="./img/icons/icon-192.png">
-    <link rel="stylesheet" href="css/style.css">
-</head>
+<head> <!-- Abre la configuración interna que no se ve en pantalla. -->
+    <meta charset="UTF-8"> <!-- Permite mostrar tildes, la letra ñ y símbolos correctamente. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta el tamaño de la página a celulares y computadoras. -->
+    <title>Mi Portfolio | Kevin Peralta</title> <!-- Define el título que aparece en la pestaña del navegador. -->
+    <link rel="stylesheet" href="css/style.css"> <!-- Conecta este archivo con la hoja de estilos visuales. -->
+</head> <!-- Cierra la configuración interna. -->
 
-<body>
+<body> <!-- Abre todo el contenido visible de la página. -->
 
-    <!-- =========================
-         HEADER
-    ========================== -->
-    <header>
-        <div class="encabezado">
-            <a href="#inicio" class="logo">Mi Portfolio</a>
-            <div class="header-actions">
-                <button type="button" id="theme-toggle" aria-label="Activar modo claro" title="Activar modo claro">☀️ Modo claro</button>
-                <button type="button" id="menu-btn" aria-label="Abrir menú">☰</button>
-            </div>
-        </div>
-        <nav>
-            <ul class="nav-links">
-                <li><a href="#inicio">Inicio</a></li>
-                <li><a href="#sobre-mi">Sobre mí</a></li>
-                <li><a href="#habilidades">Habilidades</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+    <!-- =========================================================
+         BLOQUE 2: Cabecera y menú de navegación
+         Muestra el logo, el botón de tema, el botón móvil y los enlaces.
+    ========================================================= -->
+    <header> <!-- Abre la barra superior fija de la página. -->
+        <div class="encabezado"> <!-- Contenedor principal del logo y los botones superiores. -->
+            <a href="#inicio" class="logo">Mi Portfolio</a> <!-- Logo tocable que lleva al inicio de la página. -->
+            <div class="header-actions"> <!-- Agrupa los botones de la esquina derecha. -->
+                <button type="button" id="theme-toggle" aria-label="Activar modo claro" title="Activar modo claro">☀️ Modo claro</button> <!-- Botón para cambiar entre modo oscuro y modo claro. -->
+                <button type="button" id="menu-btn" aria-label="Abrir menú">☰</button> <!-- Botón que abre o cierra el menú en celulares. -->
+            </div> <!-- Cierra el grupo de botones superiores. -->
+        </div> <!-- Cierra el contenedor del encabezado. -->
+        <nav> <!-- Abre la zona de navegación principal. -->
+            <ul class="nav-links"> <!-- Lista con los enlaces hacia cada sección. -->
+                <li><a href="#inicio">Inicio</a></li> <!-- Enlace que lleva a la sección Inicio. -->
+                <li><a href="#sobre-mi">Sobre mí</a></li> <!-- Enlace que lleva a la sección Sobre mí. -->
+                <li><a href="#habilidades">Habilidades</a></li> <!-- Enlace que lleva a la sección Habilidades. -->
+                <li><a href="#proyectos">Proyectos</a></li> <!-- Enlace que lleva a la sección Proyectos. -->
+                <li><a href="#contacto">Contacto</a></li> <!-- Enlace que lleva a la sección Contacto. -->
+            </ul> <!-- Cierra la lista de enlaces. -->
+        </nav> <!-- Cierra la zona de navegación. -->
+    </header> <!-- Cierra la barra superior fija. -->
 
-    <main>
+    <main> <!-- Abre el contenido principal de todo el portafolio. -->
 
-        <!-- =========================
-             INICIO
-        ========================== -->
-        <section id="inicio" class="hero">
-            <div class="hero-content">
-                <p class="hero-subtitle">Hola, soy</p>
-                <h1>Kevin</h1>
-                <h2>Desarrollador Web</h2>
-                <p>
-                    Soy una persona apasionada por la tecnología y el desarrollo de aplicaciones.
-                    Actualmente estoy aprendiendo y desarrollando mis conocimientos en programación y desarrollo web.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#proyectos" class="btn">Ver proyectos</a>
-                    <a href="#contacto" class="btn btn-outline">Contactarme</a>
-                </div>
-            </div>
+        <!-- =========================================================
+             BLOQUE 3: Sección Inicio y tarjeta decorativa
+             Presenta tu nombre, profesión, botones y tarjeta de datos.
+        ========================================================= -->
+        <section id="inicio" class="hero"> <!-- Sección principal de bienvenida. -->
+            <div class="hero-content"> <!-- Columna izquierda con tu presentación escrita. -->
+                <p class="hero-subtitle">Hola, soy</p> <!-- Saludo introductorio encima del nombre. -->
+                <h1>Kevin</h1> <!-- Título principal grande con tu nombre. -->
+                <h2>Desarrollador Web</h2> <!-- Subtítulo con tu rol o profesión. -->
+                <p> <!-- Abre el párrafo de presentación personal. -->
+                    Soy una persona apasionada por la tecnología y el desarrollo de aplicaciones. <!-- Primera oración de presentación. -->
+                    Actualmente estoy aprendiendo y desarrollando mis conocimientos en programación y desarrollo web. <!-- Segunda oración sobre tu aprendizaje actual. -->
+                </p> <!-- Cierra el párrafo de presentación. -->
+                <div class="hero-buttons"> <!-- Agrupa los dos botones principales de acción. -->
+                    <a href="#proyectos" class="btn">Ver proyectos</a> <!-- Botón principal que baja a la sección Proyectos. -->
+                    <a href="#contacto" class="btn btn-outline">Contactarme</a> <!-- Botón secundario con borde que baja a Contacto. -->
+                </div> <!-- Cierra el grupo de botones. -->
+            </div> <!-- Cierra la columna de presentación escrita. -->
 
-            <!-- TARJETA DE CÓDIGO -->
-            <div class="hero-code">
-                <div class="code-header">
-                    <span></span><span></span><span></span>
-                </div>
-                <div class="code-content">
-                    <p><span>&lt;developer&gt;</span></p>
-                    <p class="code-indent">name: <span>"Kevin"</span></p>
-                    <p class="code-indent">skills: <span>["HTML", "CSS", "Python"]</span></p>
-                    <p class="code-indent">projects: <span>3</span></p>
-                    <p class="code-indent">status: <span>"Learning"</span></p>
-                    <p><span>&lt;/developer&gt;</span></p>
-                </div>
-            </div>
-        </section>
+            <!-- Tarjeta decorativa con apariencia de ventana de programación -->
+            <div class="hero-code"> <!-- Contenedor de la tarjeta decorativa de la derecha. -->
+                <div class="code-header"> <!-- Barra superior de la tarjeta decorativa. -->
+                    <span></span><span></span><span></span> <!-- Tres puntitos decorativos de la barra superior. -->
+                </div> <!-- Cierra la barra superior de la tarjeta. -->
+                <div class="code-content"> <!-- Contenido interno con estilo de código. -->
+                    <p><span>&lt;developer&gt;</span></p> <!-- Etiqueta decorativa de apertura. -->
+                    <p class="code-indent">name: <span>"Kevin"</span></p> <!-- Línea decorativa que muestra tu nombre. -->
+                    <p class="code-indent">skills: <span>["HTML", "CSS", "Python"]</span></p> <!-- Línea decorativa con tecnologías destacadas. -->
+                    <p class="code-indent">projects: <span>3</span></p> <!-- Línea decorativa con la cantidad de proyectos. -->
+                    <p class="code-indent">status: <span>"Learning"</span></p> <!-- Línea decorativa con tu estado actual. -->
+                    <p><span>&lt;/developer&gt;</span></p> <!-- Etiqueta decorativa de cierre. -->
+                </div> <!-- Cierra el contenido interno de la tarjeta. -->
+            </div> <!-- Cierra la tarjeta decorativa. -->
+        </section> <!-- Cierra la sección Inicio. -->
 
-        <!-- =========================
-             SOBRE MÍ
-        ========================== -->
-        <section id="sobre-mi" class="about-page">
-            <div class="about-image">
-                <div class="image-container">
-                    <img src="img/foto-perfil.jpg" alt="Foto de Kevin">
-                </div>
-            </div>
-            <div class="about-content">
-                <p class="section-subtitle">Conoceme</p>
-                <h1>Sobre mí</h1>
-                <p>
-                    Soy Kevin Peralta, una persona interesada en el mundo de la tecnología y el desarrollo web.
-                    Actualmente estoy aprendiendo a crear sitios web utilizando HTML y CSS.
-                </p>
-                <p>
-                    Me gusta aprender cosas nuevas, experimentar con diferentes tecnologías y transformar ideas en proyectos reales.
-                </p>
-                <p>
-                    Mi objetivo es seguir desarrollando mis habilidades y crecer cada vez más dentro del mundo de la programación.
-                </p>
-            </div>
-        </section>
+        <!-- =========================================================
+             BLOQUE 4: Sección Sobre mí
+             Muestra tu foto de perfil encuadrada y una breve biografía.
+        ========================================================= -->
+        <section id="sobre-mi" class="about-page"> <!-- Sección personal Sobre mí. -->
+            <div class="about-image"> <!-- Columna izquierda que centra la foto. -->
+                <div class="image-container"> <!-- Marco cuadrado con borde celeste alrededor de la foto. -->
+                    <img src="img/foto-perfil.JPG" alt="Foto de Kevin"> <!-- Inserta tu foto de perfil con descripción alternativa. -->
+                </div> <!-- Cierra el marco de la foto. -->
+            </div> <!-- Cierra la columna de la foto. -->
+            <div class="about-content"> <!-- Columna derecha con los textos sobre vos. -->
+                <p class="section-subtitle">Conoceme</p> <!-- Subtítulo celeste de la sección. -->
+                <h1>Sobre mí</h1> <!-- Título principal de la sección. -->
+                <p> <!-- Abre el primer párrafo biográfico. -->
+                    Soy Kevin Peralta, una persona interesada en el mundo de la tecnología y el desarrollo web. <!-- Primera frase de presentación. -->
+                    Actualmente estoy aprendiendo a crear sitios web utilizando HTML y CSS. <!-- Segunda frase sobre tus conocimientos actuales. -->
+                </p> <!-- Cierra el primer párrafo. -->
+                <p> <!-- Abre el segundo párrafo. -->
+                    Me gusta aprender cosas nuevas, experimentar con diferentes tecnologías y transformar ideas en proyectos reales. <!-- Explica tu motivación al programar. -->
+                </p> <!-- Cierra el segundo párrafo. -->
+                <p> <!-- Abre el tercer párrafo. -->
+                    Mi objetivo es seguir desarrollando mis habilidades y crecer cada vez más dentro del mundo de la programación. <!-- Explica tu meta personal. -->
+                </p> <!-- Cierra el tercer párrafo. -->
+            </div> <!-- Cierra la columna de textos. -->
+        </section> <!-- Cierra la sección Sobre mí. -->
 
-        <!-- =========================
-             HABILIDADES
-        ========================== -->
-        <section id="habilidades" class="skills-page">
-            <div class="skills-header">
-                <p class="section-subtitle">Tecnologías</p>
-                <h1>Habilidades</h1>
-                <p>
-                    Estas son algunas de las tecnologías y herramientas con las que tengo experiencia y que continúo aprendiendo.
-                </p>
-            </div>
+        <!-- =========================================================
+             BLOQUE 5: Sección Habilidades
+             Muestra las 9 tecnologías en tarjetas con número, ícono y texto.
+        ========================================================= -->
+        <section id="habilidades" class="skills-page"> <!-- Sección de habilidades técnicas. -->
+            <div class="skills-header"> <!-- Encabezado introductorio de Habilidades. -->
+                <p class="section-subtitle">Tecnologías</p> <!-- Subtítulo celeste superior. -->
+                <h1>Habilidades</h1> <!-- Título principal de la sección. -->
+                <p> <!-- Abre el texto introductorio. -->
+                    Estas son algunas de las tecnologías y herramientas con las que tengo experiencia y que continúo aprendiendo. <!-- Explicación breve de las habilidades mostradas. -->
+                </p> <!-- Cierra el texto introductorio. -->
+            </div> <!-- Cierra el encabezado de Habilidades. -->
 
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <span class="skill-number">01</span>
-                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/python" alt="Python"></div>
-                    <div class="skill-info">
-                        <h2>Python</h2>
-                        <p>Programación y desarrollo de aplicaciones.</p>
-                    </div>
-                </div>
+            <div class="skills-grid"> <!-- Cuadrícula que ordena todas las tarjetas de tecnologías. -->
+                <div class="skill-card"> <!-- Tarjeta de la habilidad número 1. -->
+                    <span class="skill-number">01</span> <!-- Número visible en la esquina superior izquierda. -->
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/python" alt="Python"></div> <!-- Contenedor con el logo de Python. -->
+                    <div class="skill-info"> <!-- Bloque con el nombre y descripción de la habilidad. -->
+                        <h2>Python</h2> <!-- Nombre de la tecnología. -->
+                        <p>Programación y desarrollo de aplicaciones.</p> <!-- Descripción breve de uso. -->
+                    </div> <!-- Cierra los textos de la tarjeta. -->
+                </div> <!-- Cierra la tarjeta 01. -->
 
-                <div class="skill-card">
-                    <span class="skill-number">02</span>
-                    <div class="skill-icon"><img src="https://api.iconify.design/vscode-icons:file-type-access.svg" alt="Microsoft Access"></div>
-                    <div class="skill-info">
-                        <h2>Microsoft Access</h2>
-                        <p>Gestión y manejo de bases de datos.</p>
-                    </div>
-                </div>
+                <div class="skill-card"> <!-- Tarjeta de la habilidad número 2. -->
+                    <span class="skill-number">02</span> <!-- Número visible de la tarjeta. -->
+                    <div class="skill-icon"><img src="img/microsoft-access.svg" alt="Microsoft Access"></div> <!-- Contenedor con el logo local de Microsoft Access. -->
+                    <div class="skill-info"> <!-- Bloque con el nombre y descripción. -->
+                        <h2>Microsoft Access</h2> <!-- Nombre de la herramienta. -->
+                        <p>Gestión y manejo de bases de datos.</p> <!-- Descripción breve de uso. -->
+                    </div> <!-- Cierra los textos de la tarjeta. -->
+                </div> <!-- Cierra la tarjeta 02. -->
 
-                <div class="skill-card">
-                    <span class="skill-number">03</span>
-                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/mysql" alt="MySQL"></div>
-                    <div class="skill-info">
-                        <h2>MySQL</h2>
-                        <p>Bases de datos y consultas SQL.</p>
-                    </div>
-                </div>
+                <div class="skill-card"> <!-- Tarjeta de la habilidad número 3. -->
+                    <span class="skill-number">03</span> <!-- Número visible de la tarjeta. -->
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/mysql" alt="MySQL"></div> <!-- Contenedor con el logo de MySQL. -->
+                    <div class="skill-info"> <!-- Bloque con el nombre y descripción. -->
+                        <h2>MySQL</h2> <!-- Nombre del sistema de bases de datos. -->
+                        <p>Bases de datos y consultas SQL.</p> <!-- Descripción breve de uso. -->
+                    </div> <!-- Cierra los textos de la tarjeta. -->
+                </div> <!-- Cierra la tarjeta 03. -->
 
-                <div class="skill-card">
-                    <span class="skill-number">04</span>
-                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/c" alt="C"></div>
-                    <div class="skill-info">
-                        <h2>C</h2>
-                        <p>Programación y desarrollo de aplicaciones.</p>
-                    </div>
-                </div>
+                <div class="skill-card"> <!-- Tarjeta de la habilidad número 4. -->
+                    <span class="skill-number">04</span> <!-- Número visible de la tarjeta. -->
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/c" alt="C"></div> <!-- Contenedor con el logo del lenguaje C. -->
+                    <div class="skill-info"> <!-- Bloque con el nombre y descripción. -->
+                        <h2>C</h2> <!-- Nombre del lenguaje. -->
+                        <p>Programación y desarrollo de aplicaciones.</p> <!-- Descripción breve de uso. -->
+                    </div> <!-- Cierra los textos de la tarjeta. -->
+                </div> <!-- Cierra la tarjeta 04. -->
 
-                <div class="skill-card">
-                    <span class="skill-number">05</span>
-                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/cplusplus" alt="C++"></div>
-                    <div class="skill-info">
-                        <h2>C++</h2>
-                        <p>Programación orientada a objetos y desarrollo.</p>
-                    </div>
-                </div>
+                <div class="skill-card"> <!-- Tarjeta de la habilidad número 5. -->
+                    <span class="skill-number">05</span> <!-- Número visible de la tarjeta. -->
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/cplusplus" alt="C++"></div> <!-- Contenedor con el logo de C++. -->
+                    <div class="skill-info"> <!-- Bloque con el nombre y descripción. -->
+                        <h2>C++</h2> <!-- Nombre del lenguaje. -->
+                        <p>Programación orientada a objetos y desarrollo.</p> <!-- Descripción breve de uso. -->
+                    </div> <!-- Cierra los textos de la tarjeta. -->
+                </div> <!-- Cierra la tarjeta 05. -->
 
-                <div class="skill-card">
-                    <span class="skill-number">06</span>
-                    <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"></div>
-                    <div class="skill-info">
-                        <h2>Java</h2>
-                        <p>Desarrollo de aplicaciones y programación.</p>
-                    </div>
-                </div>
+                <div class="skill-card"> <!-- Tarjeta de la habilidad número 6. -->
+                    <span class="skill-number">06</span> <!-- Número visible de la tarjeta. -->
+                    <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"></div> <!-- Contenedor con el logo de Java. -->
+                    <div class="skill-info"> <!-- Bloque con el nombre y descripción. -->
+                        <h2>Java</h2> <!-- Nombre del lenguaje. -->
+                        <p>Desarrollo de aplicaciones y programación.</p> <!-- Descripción breve de uso. -->
+                    </div> <!-- Cierra los textos de la tarjeta. -->
+                </div> <!-- Cierra la tarjeta 06. -->
 
-                <div class="skill-card">
-                    <span class="skill-number">07</span>
-                    <div class="skill-icon"><img src="https://flet.dev/img/logo.svg" alt="Flet"></div>
-                    <div class="skill-info">
-                        <h2>Flet</h2>
-                        <p>Desarrollo de interfaces y aplicaciones.</p>
-                    </div>
-                </div>
+                <div class="skill-card"> <!-- Tarjeta de la habilidad número 7. -->
+                    <span class="skill-number">07</span> <!-- Número visible de la tarjeta. -->
+                    <div class="skill-icon"><img src="https://flet.dev/img/logo.svg" alt="Flet"></div> <!-- Contenedor con el logo de Flet. -->
+                    <div class="skill-info"> <!-- Bloque con el nombre y descripción. -->
+                        <h2>Flet</h2> <!-- Nombre de la herramienta. -->
+                        <p>Desarrollo de interfaces y aplicaciones.</p> <!-- Descripción breve de uso. -->
+                    </div> <!-- Cierra los textos de la tarjeta. -->
+                </div> <!-- Cierra la tarjeta 07. -->
 
-                <div class="skill-card">
-                    <span class="skill-number">08</span>
-                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/html5" alt="HTML5"></div>
-                    <div class="skill-info">
-                        <h2>HTML</h2>
-                        <p>Estructura y desarrollo de páginas web.</p>
-                    </div>
-                </div>
+                <div class="skill-card"> <!-- Tarjeta de la habilidad número 8. -->
+                    <span class="skill-number">08</span> <!-- Número visible de la tarjeta. -->
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/html5" alt="HTML5"></div> <!-- Contenedor con el logo de HTML5. -->
+                    <div class="skill-info"> <!-- Bloque con el nombre y descripción. -->
+                        <h2>HTML</h2> <!-- Nombre del lenguaje de estructura web. -->
+                        <p>Estructura y desarrollo de páginas web.</p> <!-- Descripción breve de uso. -->
+                    </div> <!-- Cierra los textos de la tarjeta. -->
+                </div> <!-- Cierra la tarjeta 08. -->
 
-                <div class="skill-card">
-                    <span class="skill-number">09</span>
-                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/css" alt="CSS"></div>
-                    <div class="skill-info">
-                        <h2>CSS</h2>
-                        <p>Diseño y estilos para páginas web.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+                <div class="skill-card"> <!-- Tarjeta de la habilidad número 9. -->
+                    <span class="skill-number">09</span> <!-- Número visible de la tarjeta. -->
+                    <div class="skill-icon"><img src="https://cdn.simpleicons.org/css" alt="CSS"></div> <!-- Contenedor con el logo de CSS. -->
+                    <div class="skill-info"> <!-- Bloque con el nombre y descripción. -->
+                        <h2>CSS</h2> <!-- Nombre del lenguaje de estilos visuales. -->
+                        <p>Diseño y estilos para páginas web.</p> <!-- Descripción breve de uso. -->
+                    </div> <!-- Cierra los textos de la tarjeta. -->
+                </div> <!-- Cierra la tarjeta 09. -->
+            </div> <!-- Cierra la cuadrícula de habilidades. -->
+        </section> <!-- Cierra la sección Habilidades. -->
 
-        <!-- =========================
-             PROYECTOS
-        ========================== -->
-        <section id="proyectos" class="projects-page">
+        <!-- =========================================================
+             BLOQUE 6: Sección Proyectos
+             Presenta tus 3 proyectos con descripción, etiquetas y galerías.
+        ========================================================= -->
+        <section id="proyectos" class="projects-page"> <!-- Sección principal de proyectos. -->
 
-            <div class="section-header">
-                <p class="section-subtitle">Mi trabajo</p>
-                <h1>Proyectos</h1>
-                <p>
-                    Una selección de aplicaciones y sitios web que fui desarrollando mientras aprendo programación y desarrollo web.
-                </p>
-            </div>
+            <div class="section-header"> <!-- Encabezado introductorio de Proyectos. -->
+                <p class="section-subtitle">Mi trabajo</p> <!-- Subtítulo celeste superior. -->
+                <h1>Proyectos</h1> <!-- Título principal de la sección. -->
+                <p> <!-- Abre el párrafo introductorio. -->
+                    Una selección de aplicaciones y sitios web que fui desarrollando mientras aprendo programación y desarrollo web. <!-- Explica el propósito de los proyectos. -->
+                </p> <!-- Cierra el párrafo introductorio. -->
+            </div> <!-- Cierra el encabezado de Proyectos. -->
 
-            <!-- PROYECTO 01 -->
-            <article class="project-card project-tkinter">
-                <div class="project-info">
-                    <div class="project-number">01</div>
-                    <p class="project-type">APLICACIONES DE ESCRITORIO</p>
-                    <h2>Aplicaciones con Tkinter</h2>
-                    <p class="project-description">
-                        Conjunto de aplicaciones desarrolladas en Python utilizando Tkinter para crear interfaces gráficas de escritorio.
-                    </p>
-                    <p class="project-description">
-                        En este proyecto desarrollé una calculadora de operaciones básicas y una aplicación para gestionar una lista de tareas.
-                    </p>
-                    <div class="project-technologies">
-                        <span>Python</span>
-                        <span>Tkinter</span>
-                    </div>
-                </div>
+            <!-- Proyecto 01: Aplicaciones de escritorio con Tkinter -->
+            <article class="project-card project-tkinter"> <!-- Tarjeta completa del proyecto 01. -->
+                <div class="project-info"> <!-- Columna izquierda con la información escrita. -->
+                    <div class="project-number">01</div> <!-- Número identificador del proyecto. -->
+                    <p class="project-type">APLICACIONES DE ESCRITORIO</p> <!-- Categoría del proyecto. -->
+                    <h2>Aplicaciones con Tkinter</h2> <!-- Nombre del proyecto. -->
+                    <p class="project-description"> <!-- Primer párrafo descriptivo. -->
+                        Conjunto de aplicaciones desarrolladas en Python utilizando Tkinter para crear interfaces gráficas de escritorio. <!-- Explica de qué trata el proyecto. -->
+                    </p> <!-- Cierra el primer párrafo. -->
+                    <p class="project-description"> <!-- Segundo párrafo descriptivo. -->
+                        En este proyecto desarrollé una calculadora de operaciones básicas y una aplicación para gestionar una lista de tareas. <!-- Detalla las dos apps creadas. -->
+                    </p> <!-- Cierra el segundo párrafo. -->
+                    <div class="project-technologies"> <!-- Contenedor de etiquetas de tecnologías usadas. -->
+                        <span>Python</span> <!-- Etiqueta de tecnología Python. -->
+                        <span>Tkinter</span> <!-- Etiqueta de tecnología Tkinter. -->
+                    </div> <!-- Cierra las etiquetas de tecnologías. -->
+                </div> <!-- Cierra la columna de información escrita. -->
 
-                <div class="project-gallery tkinter-gallery">
-                    <figure class="project-image">
-                        <a href="#img1">
-                            <img src="img/proyectos/calculadora.png" alt="Calculadora desarrollada con Tkinter">
-                        </a>
-                        <figcaption>Calculadora</figcaption>
-                    </figure>
+                <div class="project-gallery tkinter-gallery"> <!-- Galería de capturas del proyecto 01. -->
+                    <figure class="project-image"> <!-- Caja de la primera captura. -->
+                        <a href="#img1"> <!-- Enlace que abre la captura ampliada 1. -->
+                            <img src="img/proyectos/calculadora.png" alt="Calculadora desarrollada con Tkinter"> <!-- Miniatura de la calculadora. -->
+                        </a> <!-- Cierra el enlace de la imagen. -->
+                        <figcaption>Calculadora</figcaption> <!-- Título visible debajo de la miniatura. -->
+                    </figure> <!-- Cierra la primera captura. -->
 
-                    <figure class="project-image">
-                        <a href="#img2">
-                            <img src="img/proyectos/tareas.png" alt="Aplicación de lista de tareas desarrollada con Tkinter">
-                        </a>
-                        <figcaption>Lista de tareas</figcaption>
-                    </figure>
-                </div>
-            </article>
+                    <figure class="project-image"> <!-- Caja de la segunda captura. -->
+                        <a href="#img2"> <!-- Enlace que abre la captura ampliada 2. -->
+                            <img src="img/proyectos/tareas.png" alt="Aplicación de lista de tareas desarrollada con Tkinter"> <!-- Miniatura de la lista de tareas. -->
+                        </a> <!-- Cierra el enlace de la imagen. -->
+                        <figcaption>Lista de tareas</figcaption> <!-- Título visible debajo de la miniatura. -->
+                    </figure> <!-- Cierra la segunda captura. -->
+                </div> <!-- Cierra la galería del proyecto 01. -->
+            </article> <!-- Cierra la tarjeta del proyecto 01. -->
 
-            <!-- PROYECTO 02 -->
-            <article class="project-card project-tienda">
-                <div class="project-info">
-                    <div class="project-number">02</div>
-                    <p class="project-type">DESARROLLO WEB</p>
-                    <h2>Tienda Básicos</h2>
-                    <p class="project-description">
-                        Sitio web de una tienda online con catálogo de productos, carrito de compras y sistema de usuarios.
-                    </p>
-                    <p class="project-description">
-                        El proyecto cuenta con diferentes vistas como inicio, productos, carrito e inicio de sesión y registro.
-                    </p>
-                    <div class="project-technologies">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>PHP</span>
-                        <span>MySQL</span>
-                    </div>
-                </div>
+            <!-- Proyecto 02: Sitio web Tienda Básicos -->
+            <article class="project-card project-tienda"> <!-- Tarjeta completa del proyecto 02. -->
+                <div class="project-info"> <!-- Columna izquierda con los textos del proyecto. -->
+                    <div class="project-number">02</div> <!-- Número identificador del proyecto. -->
+                    <p class="project-type">DESARROLLO WEB</p> <!-- Categoría del proyecto. -->
+                    <h2>Tienda Básicos</h2> <!-- Nombre del proyecto. -->
+                    <p class="project-description"> <!-- Primer párrafo descriptivo. -->
+                        Sitio web de una tienda online con catálogo de productos, carrito de compras y sistema de usuarios. <!-- Describe las funciones principales. -->
+                    </p> <!-- Cierra el primer párrafo. -->
+                    <p class="project-description"> <!-- Segundo párrafo descriptivo. -->
+                        El proyecto cuenta con diferentes vistas como inicio, productos, carrito e inicio de sesión y registro. <!-- Detalla las pantallas incluidas. -->
+                    </p> <!-- Cierra el segundo párrafo. -->
+                    <div class="project-technologies"> <!-- Contenedor de etiquetas de tecnologías usadas. -->
+                        <span>HTML</span> <!-- Etiqueta de HTML. -->
+                        <span>CSS</span> <!-- Etiqueta de CSS. -->
+                        <span>PHP</span> <!-- Etiqueta de PHP. -->
+                        <span>MySQL</span> <!-- Etiqueta de MySQL. -->
+                    </div> <!-- Cierra las etiquetas de tecnologías. -->
+                </div> <!-- Cierra la columna de textos. -->
 
-                <div class="project-gallery web-gallery">
-                    <figure class="project-image main-image">
-                        <a href="#img3">
-                            <img src="img/proyectos/tienda-basicos-inicio.png" alt="Página principal de Tienda Básicos">
-                        </a>
-                        <figcaption>Página principal</figcaption>
-                    </figure>
+                <div class="project-gallery web-gallery"> <!-- Galería de capturas del proyecto 02. -->
+                    <figure class="project-image main-image"> <!-- Captura principal destacada a doble ancho. -->
+                        <a href="#img3"> <!-- Enlace que abre la captura ampliada 3. -->
+                            <img src="img/proyectos/tienda-basicos-inicio.png" alt="Página principal de Tienda Básicos"> <!-- Miniatura del inicio de Tienda Básicos. -->
+                        </a> <!-- Cierra el enlace de la imagen. -->
+                        <figcaption>Página principal</figcaption> <!-- Pie de foto debajo de la imagen. -->
+                    </figure> <!-- Cierra la captura principal. -->
 
-                    <figure class="project-image">
-                        <a href="#img4">
-                            <img src="img/proyectos/tienda-basicos-carrito.png" alt="Carrito de compras de Tienda Básicos">
-                        </a>
-                        <figcaption>Carrito</figcaption>
-                    </figure>
+                    <figure class="project-image"> <!-- Caja de la captura del carrito. -->
+                        <a href="#img4"> <!-- Enlace que abre la captura ampliada 4. -->
+                            <img src="img/proyectos/tienda-basicos-carrito.png" alt="Carrito de compras de Tienda Básicos"> <!-- Miniatura del carrito de compras. -->
+                        </a> <!-- Cierra el enlace de la imagen. -->
+                        <figcaption>Carrito</figcaption> <!-- Pie de foto debajo de la imagen. -->
+                    </figure> <!-- Cierra la captura del carrito. -->
 
-                    <figure class="project-image">
-                        <a href="#img5">
-                            <img src="img/proyectos/tienda-basicos-login.png" alt="Inicio de sesión de Tienda Básicos">
-                        </a>
-                        <figcaption>Login / Registro</figcaption>
-                    </figure>
-                </div>
-            </article>
+                    <figure class="project-image"> <!-- Caja de la captura de acceso de usuarios. -->
+                        <a href="#img5"> <!-- Enlace que abre la captura ampliada 5. -->
+                            <img src="img/proyectos/tienda-basicos-login.png" alt="Inicio de sesión de Tienda Básicos"> <!-- Miniatura del acceso de usuarios. -->
+                        </a> <!-- Cierra el enlace de la imagen. -->
+                        <figcaption>Login / Registro</figcaption> <!-- Pie de foto debajo de la imagen. -->
+                    </figure> <!-- Cierra la captura de acceso. -->
+                </div> <!-- Cierra la galería del proyecto 02. -->
+            </article> <!-- Cierra la tarjeta del proyecto 02. -->
 
-            <!-- PROYECTO 03 -->
-            <article class="project-card project-ecommerce">
-                <div class="project-info">
-                    <div class="project-number">03</div>
-                    <p class="project-type">E-COMMERCE + ADMINISTRACIÓN</p>
-                    <h2>Tienda Online</h2>
-                    <p class="project-description">
-                        Proyecto de comercio electrónico con catálogo de productos, categorías y diferentes secciones para los usuarios.
-                    </p>
-                    <p class="project-description">
-                        También desarrollé un panel administrativo desde el cual se pueden gestionar productos y categorías.
-                    </p>
-                    <div class="project-technologies">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>PHP</span>
-                        <span>MySQL</span>
-                    </div>
-                </div>
+            <!-- Proyecto 03: Comercio electrónico con panel administrativo -->
+            <article class="project-card project-ecommerce"> <!-- Tarjeta completa del proyecto 03. -->
+                <div class="project-info"> <!-- Columna izquierda con los textos del proyecto. -->
+                    <div class="project-number">03</div> <!-- Número identificador del proyecto. -->
+                    <p class="project-type">E-COMMERCE + ADMINISTRACIÓN</p> <!-- Categoría del proyecto. -->
+                    <h2>Tienda Online</h2> <!-- Nombre del proyecto. -->
+                    <p class="project-description"> <!-- Primer párrafo descriptivo. -->
+                        Proyecto de comercio electrónico con catálogo de productos, categorías y diferentes secciones para los usuarios. <!-- Describe la tienda para clientes. -->
+                    </p> <!-- Cierra el primer párrafo. -->
+                    <p class="project-description"> <!-- Segundo párrafo descriptivo. -->
+                        También desarrollé un panel administrativo desde el cual se pueden gestionar productos y categorías. <!-- Describe la parte de administración. -->
+                    </p> <!-- Cierra el segundo párrafo. -->
+                    <div class="project-technologies"> <!-- Contenedor de etiquetas de tecnologías usadas. -->
+                        <span>HTML</span> <!-- Etiqueta de HTML. -->
+                        <span>CSS</span> <!-- Etiqueta de CSS. -->
+                        <span>PHP</span> <!-- Etiqueta de PHP. -->
+                        <span>MySQL</span> <!-- Etiqueta de MySQL. -->
+                    </div> <!-- Cierra las etiquetas de tecnologías. -->
+                </div> <!-- Cierra la columna de textos. -->
 
-                <div class="project-gallery ecommerce-gallery">
-                    <figure class="project-image main-image">
-                        <a href="#img6">
-                            <img src="img/proyectos/ecommerce-inicio.png" alt="Página principal de tienda online">
-                        </a>
-                        <figcaption>Página principal</figcaption>
-                    </figure>
+                <div class="project-gallery ecommerce-gallery"> <!-- Galería de capturas del proyecto 03. -->
+                    <figure class="project-image main-image"> <!-- Captura principal destacada a doble ancho. -->
+                        <a href="#img6"> <!-- Enlace que abre la captura ampliada 6. -->
+                            <img src="img/proyectos/ecommerce-inicio.png" alt="Página principal de tienda online"> <!-- Miniatura del inicio de Tienda Online. -->
+                        </a> <!-- Cierra el enlace de la imagen. -->
+                        <figcaption>Página principal</figcaption> <!-- Pie de foto debajo de la imagen. -->
+                    </figure> <!-- Cierra la captura principal. -->
 
-                    <figure class="project-image">
-                        <a href="#img7">
-                            <img src="img/proyectos/ecommerce-productos.png" alt="Página de productos">
-                        </a>
-                        <figcaption>Productos</figcaption>
-                    </figure>
+                    <figure class="project-image"> <!-- Caja de la captura de productos. -->
+                        <a href="#img7"> <!-- Enlace que abre la captura ampliada 7. -->
+                            <img src="img/proyectos/ecommerce-productos.png" alt="Página de productos"> <!-- Miniatura de la vista de productos. -->
+                        </a> <!-- Cierra el enlace de la imagen. -->
+                        <figcaption>Productos</figcaption> <!-- Pie de foto debajo de la imagen. -->
+                    </figure> <!-- Cierra la captura de productos. -->
 
-                    <figure class="project-image">
-                        <a href="#img8">
-                            <img src="img/proyectos/ecommerce-admin.png" alt="Panel administrador">
-                        </a>
-                        <figcaption>Panel administrador</figcaption>
-                    </figure>
+                    <figure class="project-image"> <!-- Caja de la captura del panel administrador. -->
+                        <a href="#img8"> <!-- Enlace que abre la captura ampliada 8. -->
+                            <img src="img/proyectos/ecommerce-admin.png" alt="Panel administrador"> <!-- Miniatura del panel administrador. -->
+                        </a> <!-- Cierra el enlace de la imagen. -->
+                        <figcaption>Panel administrador</figcaption> <!-- Pie de foto debajo de la imagen. -->
+                    </figure> <!-- Cierra la captura del panel administrador. -->
 
-                    <figure class="project-image">
-                        <a href="#img9">
-                            <img src="img/proyectos/ecommerce-agregar.png" alt="Formulario para agregar productos">
-                        </a>
-                        <figcaption>Agregar producto</figcaption>
-                    </figure>
-                </div>
-            </article>
+                    <figure class="project-image"> <!-- Caja de la captura del formulario de carga. -->
+                        <a href="#img9"> <!-- Enlace que abre la captura ampliada 9. -->
+                            <img src="img/proyectos/ecommerce-agregar.png" alt="Formulario para agregar productos"> <!-- Miniatura del formulario para agregar productos. -->
+                        </a> <!-- Cierra el enlace de la imagen. -->
+                        <figcaption>Agregar producto</figcaption> <!-- Pie de foto debajo de la imagen. -->
+                    </figure> <!-- Cierra la captura del formulario. -->
+                </div> <!-- Cierra la galería del proyecto 03. -->
+            </article> <!-- Cierra la tarjeta del proyecto 03. -->
 
-        </section>
+        </section> <!-- Cierra la sección Proyectos. -->
 
-        <!-- MODALES LIGHTBOX PANTALLA COMPLETA (:target) -->
-        <div id="img1" class="lightbox">
-            <a href="#proyectos" class="lightbox-close">
-                <img src="img/proyectos/calculadora.png" alt="Calculadora ampliada">
-                <span class="lightbox-close-btn">✕ Click para cerrar</span>
-            </a>
-        </div>
+        <!-- =========================================================
+             BLOQUE 7: Ventanas de imágenes ampliadas
+             Muestra cada captura en pantalla completa sin mover el lugar.
+        ========================================================= -->
+        <div id="img1" class="lightbox"> <!-- Ventana ampliada oculta para la imagen 1. -->
+            <a href="#proyectos" class="lightbox-close"> <!-- Área completa tocable para cerrar la vista ampliada. -->
+                <img src="img/proyectos/calculadora.png" alt="Calculadora ampliada"> <!-- Foto ampliada de la calculadora. -->
+                <span class="lightbox-close-btn">✕ Click para cerrar</span> <!-- Etiqueta visual que indica cómo cerrar. -->
+            </a> <!-- Cierra el enlace de cierre. -->
+        </div> <!-- Cierra la ventana ampliada 1. -->
 
-        <div id="img2" class="lightbox">
-            <a href="#proyectos" class="lightbox-close">
-                <img src="img/proyectos/tareas.png" alt="Lista de tareas ampliada">
-                <span class="lightbox-close-btn">✕ Click para cerrar</span>
-            </a>
-        </div>
+        <div id="img2" class="lightbox"> <!-- Ventana ampliada oculta para la imagen 2. -->
+            <a href="#proyectos" class="lightbox-close"> <!-- Área completa tocable para cerrar la vista ampliada. -->
+                <img src="img/proyectos/tareas.png" alt="Lista de tareas ampliada"> <!-- Foto ampliada de la lista de tareas. -->
+                <span class="lightbox-close-btn">✕ Click para cerrar</span> <!-- Etiqueta visual de cierre. -->
+            </a> <!-- Cierra el enlace de cierre. -->
+        </div> <!-- Cierra la ventana ampliada 2. -->
 
-        <div id="img3" class="lightbox">
-            <a href="#proyectos" class="lightbox-close">
-                <img src="img/proyectos/tienda-basicos-inicio.png" alt="Página principal ampliada">
-                <span class="lightbox-close-btn">✕ Click para cerrar</span>
-            </a>
-        </div>
+        <div id="img3" class="lightbox"> <!-- Ventana ampliada oculta para la imagen 3. -->
+            <a href="#proyectos" class="lightbox-close"> <!-- Área completa tocable para cerrar la vista ampliada. -->
+                <img src="img/proyectos/tienda-basicos-inicio.png" alt="Página principal ampliada"> <!-- Foto ampliada del inicio de Tienda Básicos. -->
+                <span class="lightbox-close-btn">✕ Click para cerrar</span> <!-- Etiqueta visual de cierre. -->
+            </a> <!-- Cierra el enlace de cierre. -->
+        </div> <!-- Cierra la ventana ampliada 3. -->
 
-        <div id="img4" class="lightbox">
-            <a href="#proyectos" class="lightbox-close">
-                <img src="img/proyectos/tienda-basicos-carrito.png" alt="Carrito ampliado">
-                <span class="lightbox-close-btn">✕ Click para cerrar</span>
-            </a>
-        </div>
+        <div id="img4" class="lightbox"> <!-- Ventana ampliada oculta para la imagen 4. -->
+            <a href="#proyectos" class="lightbox-close"> <!-- Área completa tocable para cerrar la vista ampliada. -->
+                <img src="img/proyectos/tienda-basicos-carrito.png" alt="Carrito ampliado"> <!-- Foto ampliada del carrito. -->
+                <span class="lightbox-close-btn">✕ Click para cerrar</span> <!-- Etiqueta visual de cierre. -->
+            </a> <!-- Cierra el enlace de cierre. -->
+        </div> <!-- Cierra la ventana ampliada 4. -->
 
-        <div id="img5" class="lightbox">
-            <a href="#proyectos" class="lightbox-close">
-                <img src="img/proyectos/tienda-basicos-login.png" alt="Login ampliado">
-                <span class="lightbox-close-btn">✕ Click para cerrar</span>
-            </a>
-        </div>
+        <div id="img5" class="lightbox"> <!-- Ventana ampliada oculta para la imagen 5. -->
+            <a href="#proyectos" class="lightbox-close"> <!-- Área completa tocable para cerrar la vista ampliada. -->
+                <img src="img/proyectos/tienda-basicos-login.png" alt="Login ampliado"> <!-- Foto ampliada del inicio de sesión. -->
+                <span class="lightbox-close-btn">✕ Click para cerrar</span> <!-- Etiqueta visual de cierre. -->
+            </a> <!-- Cierra el enlace de cierre. -->
+        </div> <!-- Cierra la ventana ampliada 5. -->
 
-        <div id="img6" class="lightbox">
-            <a href="#proyectos" class="lightbox-close">
-                <img src="img/proyectos/ecommerce-inicio.png" alt="Página principal ampliada">
-                <span class="lightbox-close-btn">✕ Click para cerrar</span>
-            </a>
-        </div>
+        <div id="img6" class="lightbox"> <!-- Ventana ampliada oculta para la imagen 6. -->
+            <a href="#proyectos" class="lightbox-close"> <!-- Área completa tocable para cerrar la vista ampliada. -->
+                <img src="img/proyectos/ecommerce-inicio.png" alt="Página principal ampliada"> <!-- Foto ampliada del inicio de Tienda Online. -->
+                <span class="lightbox-close-btn">✕ Click para cerrar</span> <!-- Etiqueta visual de cierre. -->
+            </a> <!-- Cierra el enlace de cierre. -->
+        </div> <!-- Cierra la ventana ampliada 6. -->
 
-        <div id="img7" class="lightbox">
-            <a href="#proyectos" class="lightbox-close">
-                <img src="img/proyectos/ecommerce-productos.png" alt="Productos ampliado">
-                <span class="lightbox-close-btn">✕ Click para cerrar</span>
-            </a>
-        </div>
+        <div id="img7" class="lightbox"> <!-- Ventana ampliada oculta para la imagen 7. -->
+            <a href="#proyectos" class="lightbox-close"> <!-- Área completa tocable para cerrar la vista ampliada. -->
+                <img src="img/proyectos/ecommerce-productos.png" alt="Productos ampliado"> <!-- Foto ampliada de productos. -->
+                <span class="lightbox-close-btn">✕ Click para cerrar</span> <!-- Etiqueta visual de cierre. -->
+            </a> <!-- Cierra el enlace de cierre. -->
+        </div> <!-- Cierra la ventana ampliada 7. -->
 
-        <div id="img8" class="lightbox">
-            <a href="#proyectos" class="lightbox-close">
-                <img src="img/proyectos/ecommerce-admin.png" alt="Panel admin ampliado">
-                <span class="lightbox-close-btn">✕ Click para cerrar</span>
-            </a>
-        </div>
+        <div id="img8" class="lightbox"> <!-- Ventana ampliada oculta para la imagen 8. -->
+            <a href="#proyectos" class="lightbox-close"> <!-- Área completa tocable para cerrar la vista ampliada. -->
+                <img src="img/proyectos/ecommerce-admin.png" alt="Panel admin ampliado"> <!-- Foto ampliada del panel administrador. -->
+                <span class="lightbox-close-btn">✕ Click para cerrar</span> <!-- Etiqueta visual de cierre. -->
+            </a> <!-- Cierra el enlace de cierre. -->
+        </div> <!-- Cierra la ventana ampliada 8. -->
 
-        <div id="img9" class="lightbox">
-            <a href="#proyectos" class="lightbox-close">
-                <img src="img/proyectos/ecommerce-agregar.png" alt="Agregar producto ampliado">
-                <span class="lightbox-close-btn">✕ Click para cerrar</span>
-            </a>
-        </div>
+        <div id="img9" class="lightbox"> <!-- Ventana ampliada oculta para la imagen 9. -->
+            <a href="#proyectos" class="lightbox-close"> <!-- Área completa tocable para cerrar la vista ampliada. -->
+                <img src="img/proyectos/ecommerce-agregar.png" alt="Agregar producto ampliado"> <!-- Foto ampliada del formulario para agregar productos. -->
+                <span class="lightbox-close-btn">✕ Click para cerrar</span> <!-- Etiqueta visual de cierre. -->
+            </a> <!-- Cierra el enlace de cierre. -->
+        </div> <!-- Cierra la ventana ampliada 9. -->
 
-        <!-- =========================
-             CONTACTO
-        ========================== -->
-        <section id="contacto" class="contact-page">
-            <div class="section-header">
-                <p class="section-subtitle">Hablemos</p>
-                <h1>Contacto</h1>
-                <p>
-                    ¿Tenés alguna consulta o proyecto en mente? Ponete en contacto conmigo a través del formulario o mis redes sociales.
-                </p>
-            </div>
+        <!-- =========================================================
+             BLOQUE 8: Sección Contacto
+             Muestra el formulario de mensajes y tus datos de contacto.
+        ========================================================= -->
+        <section id="contacto" class="contact-page"> <!-- Sección final de contacto. -->
+            <div class="section-header"> <!-- Encabezado introductorio de Contacto. -->
+                <p class="section-subtitle">Hablemos</p> <!-- Subtítulo celeste superior. -->
+                <h1>Contacto</h1> <!-- Título principal de la sección. -->
+                <p> <!-- Abre el mensaje de invitación. -->
+                    ¿Tenés alguna consulta o proyecto en mente? Ponete en contacto conmigo a través del formulario o mis redes sociales. <!-- Invita a escribir por formulario o redes. -->
+                </p> <!-- Cierra el mensaje de invitación. -->
+            </div> <!-- Cierra el encabezado de Contacto. -->
 
-            <div class="contact-container">
-                <!-- FORMULARIO DE CONTACTO -->
-                <form action="https://formspree.io/f/tu-id-formspree" method="POST" class="contact-form">
-                    <div class="form-group">
-                        <label for="nombre">Nombre</label>
-                        <input type="text" id="nombre" name="name" placeholder="Tu nombre" required>
-                    </div>
+            <div class="contact-container"> <!-- Contenedor de dos columnas: formulario y datos. -->
+                <!-- Formulario para enviar un mensaje -->
+                <form action="https://formspree.io/f/tu-id-formspree" method="POST" class="contact-form"> <!-- Abre el formulario que envía datos por correo. -->
+                    <div class="form-group"> <!-- Grupo del campo Nombre. -->
+                        <label for="nombre">Nombre</label> <!-- Etiqueta visible del campo Nombre. -->
+                        <input type="text" id="nombre" name="name" placeholder="Tu nombre" required> <!-- Cuadro obligatorio para escribir el nombre. -->
+                    </div> <!-- Cierra el grupo Nombre. -->
 
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
-                    </div>
+                    <div class="form-group"> <!-- Grupo del campo Correo. -->
+                        <label for="email">Email</label> <!-- Etiqueta visible del campo Correo. -->
+                        <input type="email" id="email" name="email" placeholder="tu@email.com" required> <!-- Cuadro obligatorio que valida formato de correo. -->
+                    </div> <!-- Cierra el grupo Correo. -->
 
-                    <div class="form-group">
-                        <label for="mensaje">Mensaje</label>
-                        <textarea id="mensaje" name="message" rows="5" placeholder="Escribí tu mensaje acá..." required></textarea>
-                    </div>
+                    <div class="form-group"> <!-- Grupo del campo Mensaje. -->
+                        <label for="mensaje">Mensaje</label> <!-- Etiqueta visible del campo Mensaje. -->
+                        <textarea id="mensaje" name="message" rows="5" placeholder="Escribí tu mensaje acá..." required></textarea> <!-- Área obligatoria de 5 filas para escribir el mensaje. -->
+                    </div> <!-- Cierra el grupo Mensaje. -->
 
-                    <button type="submit" class="btn">Enviar mensaje</button>
-                </form>
+                    <button type="submit" class="btn">Enviar mensaje</button> <!-- Botón que envía el formulario completo. -->
+                </form> <!-- Cierra el formulario de contacto. -->
 
-                <!-- REDES Y MEDIOS DE CONTACTO -->
-                <div class="contact-info">
-                    <div class="info-item">
-                        <h3>Email</h3>
-                        <a href="mailto:tuemail@ejemplo.com">kevinaugusto15000@gmail.com</a>
-                    </div>
+                <!-- Columna con correo, ubicación y redes sociales -->
+                <div class="contact-info"> <!-- Contenedor derecho con tus datos directos. -->
+                    <div class="info-item"> <!-- Bloque de correo electrónico. -->
+                        <h3>Email</h3> <!-- Título del dato. -->
+                        <a href="mailto:tuemail@ejemplo.com">kevinaugusto15000@gmail.com</a> <!-- Enlace que abre la aplicación de correo. -->
+                    </div> <!-- Cierra el bloque de correo. -->
 
-                    <div class="info-item">
-                        <h3>Ubicación</h3>
-                        <p>Argentina</p>
-                    </div>
+                    <div class="info-item"> <!-- Bloque de ubicación. -->
+                        <h3>Ubicación</h3> <!-- Título del dato. -->
+                        <p>Argentina</p> <!-- País de residencia. -->
+                    </div> <!-- Cierra el bloque de ubicación. -->
 
-                    <div class="info-item">
-                        <h3>Redes Sociales</h3>
-                        <div class="social-links">
-                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
-                            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+                    <div class="info-item"> <!-- Bloque de redes sociales. -->
+                        <h3>Redes Sociales</h3> <!-- Título del bloque de redes. -->
+                        <div class="social-links"> <!-- Agrupa los botones de redes en fila. -->
+                            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> <!-- Enlace a GitHub que se abre en pestaña nueva segura. -->
+                            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a> <!-- Enlace a LinkedIn que se abre en pestaña nueva segura. -->
+                        </div> <!-- Cierra el grupo de redes. -->
+                    </div> <!-- Cierra el bloque de redes sociales. -->
+                </div> <!-- Cierra la columna de datos de contacto. -->
+            </div> <!-- Cierra el contenedor de dos columnas. -->
+        </section> <!-- Cierra la sección Contacto. -->
 
-    </main>
+    </main> <!-- Cierra el contenido principal de la página. -->
 
-    <!-- =========================
-         FOOTER
-    ========================== -->
-    <footer>
-        <p>© 2026 Kevin. Todos los derechos reservados.</p>
-    </footer>
-    <script src="./Js/script.js"></script>
-</body>
-</html>
+    <!-- =========================================================
+         BLOQUE 9: Pie de página y conexión con JavaScript
+         Muestra los derechos de autor y carga el archivo interactivo.
+    ========================================================= -->
+    <footer> <!-- Abre el pie de página inferior. -->
+        <p>© 2026 Kevin. Todos los derechos reservados.</p> <!-- Texto de derechos de autor. -->
+    </footer> <!-- Cierra el pie de página. -->
+    <script src="Js/script.js"></script> <!-- Carga el archivo con toda la lógica interactiva de la página. -->
+</body> <!-- Cierra el cuerpo visible de la página. -->
+</html> <!-- Cierra todo el documento. -->
